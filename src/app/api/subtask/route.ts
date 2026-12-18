@@ -1,5 +1,4 @@
 import {
-  createSubtaskChain,
   createSubtaskGlobalLimiter,
   errorResponse,
   getEnv,
@@ -8,6 +7,7 @@ import {
   successResponse,
   type UnkeyStatusCode,
 } from '@/lib';
+import { createSubtaskChain } from '@/lib/langchain';
 import { subtaskRequestSchema } from '@/schema/kanban';
 import { withUnkey } from '@unkey/nextjs';
 
